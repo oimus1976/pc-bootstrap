@@ -13,6 +13,7 @@ Windows PC を「壊れてもすぐ戻せる」状態で
 
 - `docs/`: 設計・判断理由、セットアップ手順
 - `vscode/`: VS Code 関連の管理対象
+- [`bootstrap/`](bootstrap/README.md): WinGetを使う共通開発環境セットアップ（既定は計画のみ）
 
 READMEに記載していない構成は、実装・検証できたものから段階的に追加する。
 
